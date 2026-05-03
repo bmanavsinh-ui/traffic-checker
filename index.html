@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Checker Pro</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Maps API -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>🚦 Traffic Checker</h1>
+</header>
+
+<div class="container">
+
+    <div class="inputs">
+        <input id="source" type="text" placeholder="Enter Source">
+        <input id="destination" type="text" placeholder="Enter Destination">
+        <button onclick="calculateRoute()">Check Traffic</button>
+    </div>
+
+    <div id="info"></div>
+
+    <div id="map"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
